@@ -1,0 +1,28 @@
+{
+  "name": "@wws-1004/ui",
+  "version": "0.1.1",
+  "description": "WWS Flutter design system for Vue 3 and CSS",
+  "license": "UNLICENSED",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wws-1004/my-project-ui.git"
+  },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "files": ["web", "tokens.json"],
+  "exports": {
+    ".": "./web/index.ts",
+    "./styles.css": "./web/styles.css",
+    "./tokens.css": "./web/tokens.css",
+    "./tokens.json": "./tokens.json",
+    "./tailwind": "./web/tailwind.cjs"
+  },
+  "sideEffects": ["**/*.css"],
+  "peerDependencies": { "vue": "^3.5.0" },
+  "peerDependenciesMeta": { "vue": { "optional": true } },
+  "scripts": {
+    "generate": "node tool/generate.mjs",
+    "check": "node tool/generate.mjs --check",
+    "prepack": "npm run check"
+  }
+}

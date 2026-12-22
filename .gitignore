@@ -1,0 +1,24 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+/pubspec.lock
+/doc/api/
+
+# Node / npm
+node_modules/
+*.tgz
+*.log
+.npmrc
+.env
+.env.*
+
+# Local files
+.DS_Store
+.idea/
+.vscode/
+*.iml

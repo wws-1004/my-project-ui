@@ -1,0 +1,14 @@
+name: wws_ui
+description: Shared WWS theme, widgets and motion for Flutter.
+version: 0.1.1
+repository: https://github.com/wws-1004/my-project-ui
+publish_to: none
+environment:
+  sdk: ^3.10.7
+  flutter: '>=3.38.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

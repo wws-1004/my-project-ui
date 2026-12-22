@@ -1,0 +1,130 @@
+/* Generated from tokens.json by npm run generate. Do not edit. */
+:root {
+  --wws-ink: #19223A;
+  --wws-ink-soft: #788198;
+  --wws-canvas: #F5F6FB;
+  --wws-surface: #FFFFFF;
+  --wws-line: #E9ECF4;
+  --wws-cobalt: #6257E8;
+  --wws-blue-soft: #EEEDFF;
+  --wws-lime: #82E6D2;
+  --wws-lime-soft: #E7F8F2;
+  --wws-coral: #FA9677;
+  --wws-coral-soft: #FFF0EB;
+  --wws-success: #228B71;
+  --wws-danger: #D95D63;
+  --wws-card-radius: 22px;
+  --wws-card-padding: 22px;
+  --wws-card-shadow-blur: 22px;
+  --wws-card-shadow-y: 6px;
+  --wws-button-height: 52px;
+  --wws-button-radius: 17px;
+  --wws-button-padding-x: 16px;
+  --wws-button-icon-size: 18px;
+  --wws-button-gap: 10px;
+  --wws-field-radius: 16px;
+  --wws-field-padding-x: 18px;
+  --wws-field-padding-y: 16px;
+  --wws-field-focus-width: 1.4px;
+  --wws-search-radius: 12px;
+  --wws-search-height: 42px;
+  --wws-search-padding-x: 12px;
+  --wws-search-padding-y: 11px;
+  --wws-search-font-size: 13px;
+  --wws-search-icon-size: 19px;
+  --wws-tag-radius: 10px;
+  --wws-tag-padding-x: 12px;
+  --wws-tag-padding-y: 7px;
+  --wws-tag-font-size: 11px;
+  --wws-project-radius: 16px;
+  --wws-project-padding: 16px;
+  --wws-project-compact-padding: 12px;
+  --wws-section-top: 26px;
+  --wws-section-bottom: 16px;
+  --wws-section-gap: 7px;
+  --wws-eyebrow-font-size: 10px;
+  --wws-eyebrow-spacing: 1.4px;
+  --wws-reveal-offset: 16px;
+  --wws-card-border-opacity: 0.7;
+  --wws-card-shadow-opacity: 0.025;
+  --wws-search-line-height: 1.35;
+  --wws-press-scale: 0.975;
+  --wws-reveal: 420ms;
+  --wws-press: 140ms;
+  --wws-font-family: 'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif;
+  --wws-dark-muted: #C1C8D8;
+}
+
+.wws-headline-large {
+  font-family: var(--wws-font-family);
+  color: var(--wws-ink);
+  font-size: 32px;
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+}
+
+.wws-headline-medium {
+  font-family: var(--wws-font-family);
+  color: var(--wws-ink);
+  font-size: 26px;
+  line-height: 1.18;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.wws-title-large {
+  font-family: var(--wws-font-family);
+  color: var(--wws-ink);
+  font-size: 21px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.wws-title-medium {
+  font-family: var(--wws-font-family);
+  color: var(--wws-ink);
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.wws-body-large {
+  font-family: var(--wws-font-family);
+  color: var(--wws-ink-soft);
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+.wws-body-medium {
+  font-family: var(--wws-font-family);
+  color: var(--wws-ink-soft);
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+.wws-project {
+  background-color: #EDF5F2;
+  color: var(--wws-ink);
+  --wws-project-muted: var(--wws-ink-soft);
+}
+
+.wws-project[data-theme="canton365"] {
+  background-color: #FFEFE9;
+  color: var(--wws-ink);
+  --wws-project-muted: var(--wws-ink-soft);
+}
+
+.wws-project[data-theme="cantonOfficial"] {
+  background-color: #EAF1FF;
+  color: var(--wws-ink);
+  --wws-project-muted: var(--wws-ink-soft);
+}
+
+.wws-project[data-theme="underArmour"] {
+  background-color: #252D42;
+  color: var(--wws-surface);
+  --wws-project-muted: var(--wws-dark-muted);
+}

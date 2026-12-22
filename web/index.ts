@@ -1,0 +1,6 @@
+export { default as WwsButton } from './WwsButton.vue'
+export { default as WwsCard } from './WwsCard.vue'
+export { default as WwsSearch } from './WwsSearch.vue'
+export { default as WwsTag } from './WwsTag.vue'
+export { default as WwsSectionTitle } from './WwsSectionTitle.vue'
+export { default as WwsErrorNotice } from './WwsErrorNotice.vue'
